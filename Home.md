@@ -12,8 +12,6 @@ docker push insecureapps/dvpwa-sqli:latest
 Then use this docker compose so you don't have to build it every time:
 
 ```yaml
-version: '3.3'
-
 services:
   postgres:
     build:
